@@ -13,20 +13,24 @@ A custom theme for T3 Code that matches the stock light and dark themes, adds ge
 
 ## Installation
 
-### Quick install (macOS / Linux)
+### Install via GUI
+
+1. Download [`snow.json`](https://raw.githubusercontent.com/johnnymayodev/T3-Code-Snow-Theme/main/snow.json) (or copy its contents).
+2. In T3 Code, open **Settings** → **Appearance**.
+3. Click **Add theme**.
+4. Under **or import a file**, do one of the following:
+   - Click **Choose files** and select `snow.json` (or drag and drop `snow.json` onto the **Theme file** area).
+   - Or paste the contents of `snow.json` into the **Theme JSON** box.
+5. Click **Add theme** at the bottom of the dialog. **Snow** will be added and selected automatically.
+
+### Install via terminal (macOS / Linux)
 
 ```bash
 mkdir -p ~/.t3/userdata/themes
 curl -fsSL https://raw.githubusercontent.com/johnnymayodev/T3-Code-Snow-Theme/main/snow.json -o ~/.t3/userdata/themes/snow.json
 ```
 
-### Manual install
-
-Download [`snow.json`](./snow.json) and place it in your T3 Code themes directory:
-
-```text
-~/.t3/userdata/themes/snow.json
-```
+Or manually place [`snow.json`](./snow.json) into `~/.t3/userdata/themes/snow.json`.
 
 ## Usage
 
