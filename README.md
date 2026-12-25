@@ -1,13 +1,14 @@
 # T3 Code Snow Theme
 
-A custom theme for T3 Code that matches the stock light and dark themes, adds gently falling snow behind the conversation, and builds snow drifts along the prompt box and user message bubbles.
+A custom theme for T3 Code that matches the stock light and dark themes, adds gently falling snow behind the conversation, builds snow drifts along the prompt box and user message bubbles, and lets you gradually clear drifts by hovering over them.
 
 ## Features
 
 - **Matches stock T3 Code** in both light and dark modes.
 - **Falling snow** rendered with two parallax SVG flake layers behind chat messages.
 - **Accumulating snow drifts** on top of the prompt box and user message bubbles that gradually build up over ~4 minutes.
-- **Reduced motion support** via `prefers-reduced-motion: reduce` (pauses snowfall and shows the drifts statically).
+- **Gradual hover-to-melt** — hovering over a user message bubble or the prompt box slowly melts its snow drift (~2.6s to fully clear, so brief passes shave off a little at a time); moving away lets it slowly rebuild over ~3 minutes.
+- **Reduced motion support** via `prefers-reduced-motion: reduce` (pauses snowfall, transitions, and shows the drifts statically).
 - **Low overhead composer** — disables backdrop blur on the prompt box so falling flakes behind it don't trigger continuous blur recomputation.
 - **Survives app updates** — installed as a standalone user theme file outside the app bundle.
 
